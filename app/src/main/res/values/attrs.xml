@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--这里的资源表示的是属性，即自定义组件时可能会用到一些原本没有的属性，再次定义-->
+<resources>
+
+    <declare-styleable name="ExpandableTextView">
+        <!--   指定要定义的属性      -->
+        <attr name="my_text" format="string"/>
+        <attr name="my_color" format="color"/>
+        <!--  文本的大小      -->
+        <attr name="my_textSize" format="dimension"/>
+    </declare-styleable>
+</resources>

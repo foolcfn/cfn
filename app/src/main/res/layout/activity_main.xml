@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/anim_bj"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="补间动画"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/pro_bt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="属性动画"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/anim_bj" />
+
+    <Button
+        android:id="@+id/tra_main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="过渡动画"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/pro_bt" />
+
+    <Button
+        android:id="@+id/extend_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="扩展View"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tra_main" />
+
+    <Button
+        android:id="@+id/extend_view2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="组合view"
+        app:layout_constraintTop_toBottomOf="@id/extend_view"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+    <Button
+        android:id="@+id/Pie_View"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PieView 组件"
+        app:layout_constraintTop_toBottomOf="@id/extend_view2"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+    <Button
+        android:id="@+id/Line_View"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Line 组件"
+        app:layout_constraintTop_toBottomOf="@id/Pie_View"
+        app:layout_constraintLeft_toLeftOf="parent"
+        />
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

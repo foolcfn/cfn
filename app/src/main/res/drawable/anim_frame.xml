@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    <!--  是否循环播放  -->
+    <item android:duration="100" android:drawable="@drawable/b000" />
+    <item android:duration="100" android:drawable="@drawable/b001" />
+    <item android:duration="100" android:drawable="@drawable/b002" />
+    <item android:duration="100" android:drawable="@drawable/b003" />
+    <item android:duration="100" android:drawable="@drawable/b004" />
+    <item android:duration="100" android:drawable="@drawable/b005" />
+    <item android:duration="100" android:drawable="@drawable/b006" />
+    <item android:duration="100" android:drawable="@drawable/b007" />
+    <item android:duration="100" android:drawable="@drawable/b008" />
+    <item android:duration="100" android:drawable="@drawable/b009" />
+    <item android:duration="100" android:drawable="@drawable/b010" />
+    <item android:duration="100" android:drawable="@drawable/b011" />
+    <item android:duration="100" android:drawable="@drawable/b012" />
+    <item android:duration="100" android:drawable="@drawable/b013" />
+    <item android:duration="100" android:drawable="@drawable/b014" />
+    <item android:duration="100" android:drawable="@drawable/b015" />
+    <item android:duration="100" android:drawable="@drawable/b016" />
+    <item android:duration="100" android:drawable="@drawable/b017" />
+    <item android:duration="100" android:drawable="@drawable/b018" />
+    <item android:duration="100" android:drawable="@drawable/b019" />
+    <item android:duration="100" android:drawable="@drawable/b020" />
+    <item android:duration="100" android:drawable="@drawable/b021" />
+    <item android:duration="100" android:drawable="@drawable/b022" />
+    <item android:duration="100" android:drawable="@drawable/b023" />
+    <item android:duration="100" android:drawable="@drawable/b024" />
+    <item android:duration="100" android:drawable="@drawable/b025" />
+    <item android:duration="100" android:drawable="@drawable/b026" />
+    <item android:duration="100" android:drawable="@drawable/b027" />
+    <item android:duration="100" android:drawable="@drawable/b028" />
+    <item android:duration="100" android:drawable="@drawable/b029" />
+    <item android:duration="100" android:drawable="@drawable/b030" />
+    <item android:duration="100" android:drawable="@drawable/b031" />
+    <item android:duration="100" android:drawable="@drawable/b032" />
+    <item android:duration="100" android:drawable="@drawable/b033" />
+    <item android:duration="100" android:drawable="@drawable/b034" />
+    <item android:duration="100" android:drawable="@drawable/b035" />
+    <item android:duration="100" android:drawable="@drawable/b036" />
+    <item android:duration="100" android:drawable="@drawable/b037" />
+    <item android:duration="100" android:drawable="@drawable/b038" />
+    <item android:duration="100" android:drawable="@drawable/b039" />
+    <item android:duration="100" android:drawable="@drawable/b040" />
+    <item android:duration="100" android:drawable="@drawable/b041" />
+    <item android:duration="100" android:drawable="@drawable/b042" />
+    <item android:duration="100" android:drawable="@drawable/b043" />
+    <item android:duration="100" android:drawable="@drawable/b044" />
+    <item android:duration="100" android:drawable="@drawable/b045" />
+    <item android:duration="100" android:drawable="@drawable/b046" />
+    <item android:duration="100" android:drawable="@drawable/b047" />
+    <item android:duration="100" android:drawable="@drawable/b048" />
+    <item android:duration="100" android:drawable="@drawable/b049" />
+    <item android:duration="100" android:drawable="@drawable/b050" />
+
+</animation-list>
